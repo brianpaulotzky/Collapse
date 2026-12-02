@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T10:12:34.963209+00:00",
+  "fetched_at": "2026-12-02T07:58:42.317260+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -20,12 +20,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.68,
-      "observation_date": "2026-11-27",
+      "value": 3.6,
+      "observation_date": "2026-11-30",
       "status": "available",
-      "previous_date": "2026-11-26",
-      "previous_value": 3.77,
-      "change_pct": -2.3872679045092826
+      "previous_date": "2026-11-27",
+      "previous_value": 3.68,
+      "change_pct": -2.1739130434782594
     },
     {
       "id": "VXVCLS",
@@ -33,12 +33,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VXVCLS",
-      "value": 23.82,
-      "observation_date": "2026-11-27",
+      "value": 22.63,
+      "observation_date": "2026-11-30",
       "status": "available",
-      "previous_date": "2026-11-25",
-      "previous_value": 26.29,
-      "change_pct": -9.395207303157093
+      "previous_date": "2026-11-27",
+      "previous_value": 23.82,
+      "change_pct": -4.995801847187242
     },
     {
       "id": "GDP",
@@ -72,12 +72,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DJIA",
-      "value": 50823.73,
-      "observation_date": "2026-11-30",
+      "value": 50935.33,
+      "observation_date": "2026-12-01",
       "status": "available",
-      "previous_date": "2026-11-27",
-      "previous_value": 50774.94,
-      "change_pct": 0.09609070931448915
+      "previous_date": "2026-11-30",
+      "previous_value": 50823.73,
+      "change_pct": 0.21958246669420145
     },
     {
       "id": "NASDAQ100",
@@ -85,12 +85,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQ100",
-      "value": 27065.43,
-      "observation_date": "2026-11-30",
+      "value": 27523.77,
+      "observation_date": "2026-12-01",
       "status": "available",
-      "previous_date": "2026-11-27",
-      "previous_value": 26726.39,
-      "change_pct": 1.2685589037651601
+      "previous_date": "2026-11-30",
+      "previous_value": 27065.43,
+      "change_pct": 1.6934517574632935
     },
     {
       "id": "SP500",
@@ -111,12 +111,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "value": 24479.21,
-      "observation_date": "2026-11-30",
+      "value": 24800.05,
+      "observation_date": "2026-12-01",
       "status": "available",
-      "previous_date": "2026-11-27",
-      "previous_value": 24129.5,
-      "change_pct": 1.4493047928883618
+      "previous_date": "2026-11-30",
+      "previous_value": 24479.21,
+      "change_pct": 1.310663211762142
     },
     {
       "id": "VIXCLS",
@@ -124,12 +124,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 23.81,
-      "observation_date": "2026-11-27",
+      "value": 21.96,
+      "observation_date": "2026-11-30",
       "status": "available",
-      "previous_date": "2026-11-26",
-      "previous_value": 26.8,
-      "change_pct": -11.15671641791045
+      "previous_date": "2026-11-27",
+      "previous_value": 23.81,
+      "change_pct": -7.769844603107934
     },
     {
       "id": "DGS10",
@@ -137,12 +137,12 @@
       "unit": "%",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "value": 4.94,
-      "observation_date": "2026-11-27",
+      "value": 4.93,
+      "observation_date": "2026-11-30",
       "status": "available",
-      "previous_date": "2026-11-25",
-      "previous_value": 4.85,
-      "change_pct": 1.8556701030927991
+      "previous_date": "2026-11-27",
+      "previous_value": 4.94,
+      "change_pct": -0.2024291497975894
     },
     {
       "id": "T10Y2Y",
