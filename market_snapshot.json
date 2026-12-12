@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:09:31.044901+00:00",
+  "fetched_at": "2026-12-12T09:33:27.397507+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -7,12 +7,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/T10Y3M",
-      "value": 0.57,
-      "observation_date": "2026-12-10",
+      "value": 0.51,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 0.54,
-      "change_pct": 5.555555555555536
+      "previous_date": "2026-12-10",
+      "previous_value": 0.57,
+      "change_pct": -10.526315789473673
     },
     {
       "id": "BAMLH0A0HYM2",
@@ -72,12 +72,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DJIA",
-      "value": 49148.59,
-      "observation_date": "2026-12-10",
+      "value": 48993.88,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 50735.17,
-      "change_pct": -3.127179824173254
+      "previous_date": "2026-12-10",
+      "previous_value": 49148.59,
+      "change_pct": -0.3147801391657379
     },
     {
       "id": "NASDAQ100",
@@ -85,12 +85,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQ100",
-      "value": 25980.12,
-      "observation_date": "2026-12-10",
+      "value": 26312.85,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 26852.44,
-      "change_pct": -3.2485688451403316
+      "previous_date": "2026-12-10",
+      "previous_value": 25980.12,
+      "change_pct": 1.2807100198151566
     },
     {
       "id": "SP500",
@@ -98,12 +98,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/SP500",
-      "value": 7046.57,
-      "observation_date": "2026-12-10",
+      "value": 7066.17,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 7258.07,
-      "change_pct": -2.913997798312773
+      "previous_date": "2026-12-10",
+      "previous_value": 7046.57,
+      "change_pct": 0.27814951103870555
     },
     {
       "id": "NASDAQCOM",
@@ -111,12 +111,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "value": 23334.34,
-      "observation_date": "2026-12-10",
+      "value": 23587.96,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 24063.38,
-      "change_pct": -3.0296658241693475
+      "previous_date": "2026-12-10",
+      "previous_value": 23334.34,
+      "change_pct": 1.0868959653454802
     },
     {
       "id": "VIXCLS",
@@ -137,12 +137,12 @@
       "unit": "%",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "value": 4.92,
-      "observation_date": "2026-12-09",
+      "value": 4.93,
+      "observation_date": "2026-12-10",
       "status": "available",
-      "previous_date": "2026-12-08",
-      "previous_value": 5.01,
-      "change_pct": -1.7964071856287345
+      "previous_date": "2026-12-09",
+      "previous_value": 4.92,
+      "change_pct": 0.20325203252031798
     },
     {
       "id": "T10Y2Y",
@@ -150,12 +150,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "value": 0.15,
-      "observation_date": "2026-12-10",
+      "value": 0.14,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-12-09",
-      "previous_value": 0.14,
-      "change_pct": 7.14285714285714
+      "previous_date": "2026-12-10",
+      "previous_value": 0.15,
+      "change_pct": -6.666666666666654
     },
     {
       "id": "BAA10YM",
