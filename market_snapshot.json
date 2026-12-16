@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T05:14:40.803468+00:00",
+  "fetched_at": "2026-12-16T15:59:54.514594+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -20,12 +20,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.85,
-      "observation_date": "2026-12-14",
+      "value": 3.91,
+      "observation_date": "2026-12-15",
       "status": "available",
-      "previous_date": "2026-12-11",
-      "previous_value": 3.8,
-      "change_pct": 1.3157894736842257
+      "previous_date": "2026-12-14",
+      "previous_value": 3.85,
+      "change_pct": 1.558441558441559
     },
     {
       "id": "VXVCLS",
@@ -33,12 +33,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VXVCLS",
-      "value": 25.06,
-      "observation_date": "2026-12-14",
+      "value": 25.83,
+      "observation_date": "2026-12-15",
       "status": "available",
-      "previous_date": "2026-12-11",
-      "previous_value": 24.22,
-      "change_pct": 3.4682080924855585
+      "previous_date": "2026-12-14",
+      "previous_value": 25.06,
+      "change_pct": 3.0726256983240274
     },
     {
       "id": "GDP",
@@ -124,12 +124,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 24.61,
-      "observation_date": "2026-12-14",
+      "value": 25.4,
+      "observation_date": "2026-12-15",
       "status": "available",
-      "previous_date": "2026-12-11",
-      "previous_value": 23.25,
-      "change_pct": 5.849462365591385
+      "previous_date": "2026-12-14",
+      "previous_value": 24.61,
+      "change_pct": 3.210077204388462
     },
     {
       "id": "DGS10",
@@ -189,12 +189,12 @@
       "unit": "index",
       "max_age_days": 21,
       "source": "https://fred.stlouisfed.org/series/NFCI",
-      "value": -0.422,
-      "observation_date": "2026-12-04",
+      "value": -0.433,
+      "observation_date": "2026-12-11",
       "status": "available",
-      "previous_date": "2026-11-27",
-      "previous_value": -0.423,
-      "change_pct": -0.23640661938534313
+      "previous_date": "2026-12-04",
+      "previous_value": -0.429,
+      "change_pct": 0.932400932400923
     },
     {
       "id": "STLFSI4",
