@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T23:03:04.805302+00:00",
+  "fetched_at": "2026-12-17T03:15:18.585303+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -72,12 +72,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DJIA",
-      "value": 47713.51,
-      "observation_date": "2026-12-15",
+      "value": 47916.42,
+      "observation_date": "2026-12-16",
       "status": "available",
-      "previous_date": "2026-12-14",
-      "previous_value": 48499.55,
-      "change_pct": -1.6207160684996058
+      "previous_date": "2026-12-15",
+      "previous_value": 47713.51,
+      "change_pct": 0.42526739282018333
     },
     {
       "id": "NASDAQ100",
@@ -98,12 +98,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/SP500",
-      "value": 6893.46,
-      "observation_date": "2026-12-15",
+      "value": 6974.08,
+      "observation_date": "2026-12-16",
       "status": "available",
-      "previous_date": "2026-12-14",
-      "previous_value": 6984.58,
-      "change_pct": -1.304588106944149
+      "previous_date": "2026-12-15",
+      "previous_value": 6893.46,
+      "change_pct": 1.1695142932576674
     },
     {
       "id": "NASDAQCOM",
