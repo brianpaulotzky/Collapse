@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T17:54:37.616996+00:00",
+  "fetched_at": "2026-12-18T21:58:27.921967+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -137,12 +137,12 @@
       "unit": "%",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "value": 4.9,
-      "observation_date": "2026-12-16",
+      "value": 4.99,
+      "observation_date": "2026-12-17",
       "status": "available",
-      "previous_date": "2026-12-15",
-      "previous_value": 4.84,
-      "change_pct": 1.2396694214876103
+      "previous_date": "2026-12-16",
+      "previous_value": 4.9,
+      "change_pct": 1.8367346938775508
     },
     {
       "id": "T10Y2Y",
