@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T17:54:32.260409+00:00",
+  "fetched_at": "2026-12-23T22:55:31.052205+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -8,9 +8,9 @@
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/T10Y3M",
       "value": 0.57,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "previous_value": 0.57,
       "change_pct": 0.0
     },
@@ -138,11 +138,11 @@
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DGS10",
       "value": 5.02,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "status": "available",
-      "previous_date": "2026-12-18",
-      "previous_value": 4.98,
-      "change_pct": 0.8032128514056103
+      "previous_date": "2026-12-21",
+      "previous_value": 5.02,
+      "change_pct": 0.0
     },
     {
       "id": "T10Y2Y",
@@ -151,11 +151,11 @@
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/T10Y2Y",
       "value": 0.17,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 0.16,
-      "change_pct": 6.25
+      "previous_date": "2026-12-22",
+      "previous_value": 0.17,
+      "change_pct": 0.0
     },
     {
       "id": "BAA10YM",
@@ -176,12 +176,12 @@
       "unit": "USD/barrel",
       "max_age_days": 10,
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "value": 77.73,
-      "observation_date": "2026-12-15",
+      "value": 86.64,
+      "observation_date": "2026-12-22",
       "status": "available",
-      "previous_date": "2026-12-14",
-      "previous_value": 79.19,
-      "change_pct": -1.8436671296880869
+      "previous_date": "2026-12-21",
+      "previous_value": 84.47,
+      "change_pct": 2.5689593938676536
     },
     {
       "id": "NFCI",
