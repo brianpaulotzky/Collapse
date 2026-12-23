@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T03:19:28.337964+00:00",
+  "fetched_at": "2026-12-23T10:56:37.222872+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -85,12 +85,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQ100",
-      "value": 27897.92,
-      "observation_date": "2026-12-21",
+      "value": 27528.26,
+      "observation_date": "2026-12-22",
       "status": "available",
-      "previous_date": "2026-12-18",
-      "previous_value": 27826.76,
-      "change_pct": 0.255725064649992
+      "previous_date": "2026-12-21",
+      "previous_value": 27897.92,
+      "change_pct": -1.325045021277571
     },
     {
       "id": "SP500",
@@ -98,12 +98,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/SP500",
-      "value": 7349.16,
-      "observation_date": "2026-12-21",
+      "value": 7318.07,
+      "observation_date": "2026-12-22",
       "status": "available",
-      "previous_date": "2026-12-18",
-      "previous_value": 7301.33,
-      "change_pct": 0.6550861281437781
+      "previous_date": "2026-12-21",
+      "previous_value": 7349.16,
+      "change_pct": -0.42304154488403967
     },
     {
       "id": "NASDAQCOM",
@@ -111,12 +111,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "value": 25017.28,
-      "observation_date": "2026-12-21",
+      "value": 24745.98,
+      "observation_date": "2026-12-22",
       "status": "available",
-      "previous_date": "2026-12-18",
-      "previous_value": 24888.18,
-      "change_pct": 0.5187201314037271
+      "previous_date": "2026-12-21",
+      "previous_value": 25017.28,
+      "change_pct": -1.0844504278642586
     },
     {
       "id": "VIXCLS",
