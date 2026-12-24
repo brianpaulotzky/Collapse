@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T03:15:16.441684+00:00",
+  "fetched_at": "2026-12-24T10:28:24.773228+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -85,12 +85,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQ100",
-      "value": 27528.26,
-      "observation_date": "2026-12-22",
+      "value": 27865.04,
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 27897.92,
-      "change_pct": -1.325045021277571
+      "previous_date": "2026-12-22",
+      "previous_value": 27528.26,
+      "change_pct": 1.2233973378629859
     },
     {
       "id": "SP500",
@@ -111,12 +111,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "value": 24745.98,
-      "observation_date": "2026-12-22",
+      "value": 25028.96,
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 25017.28,
-      "change_pct": -1.0844504278642586
+      "previous_date": "2026-12-22",
+      "previous_value": 24745.98,
+      "change_pct": 1.1435392738537775
     },
     {
       "id": "VIXCLS",
