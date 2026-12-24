@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T10:28:24.773228+00:00",
+  "fetched_at": "2026-12-24T17:27:24.738145+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -20,12 +20,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.58,
-      "observation_date": "2026-12-22",
+      "value": 3.55,
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 3.57,
-      "change_pct": 0.2801120448179262
+      "previous_date": "2026-12-22",
+      "previous_value": 3.58,
+      "change_pct": -0.8379888268156499
     },
     {
       "id": "VXVCLS",
@@ -33,12 +33,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VXVCLS",
-      "value": 20.13,
-      "observation_date": "2026-12-22",
+      "value": 19.16,
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 19.89,
-      "change_pct": 1.2066365007541435
+      "previous_date": "2026-12-22",
+      "previous_value": 20.13,
+      "change_pct": -4.818678589170389
     },
     {
       "id": "GDP",
@@ -124,12 +124,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 17.35,
-      "observation_date": "2026-12-22",
+      "value": 15.68,
+      "observation_date": "2026-12-23",
       "status": "available",
-      "previous_date": "2026-12-21",
-      "previous_value": 17.0,
-      "change_pct": 2.0588235294117796
+      "previous_date": "2026-12-22",
+      "previous_value": 17.35,
+      "change_pct": -9.625360230547564
     },
     {
       "id": "DGS10",
