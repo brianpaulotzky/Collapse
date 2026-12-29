@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T08:19:26.712467+00:00",
+  "fetched_at": "2026-12-29T16:47:56.223115+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -20,12 +20,12 @@
       "unit": "percentage points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.53,
-      "observation_date": "2026-12-24",
+      "value": 3.52,
+      "observation_date": "2026-12-28",
       "status": "available",
-      "previous_date": "2026-12-23",
-      "previous_value": 3.55,
-      "change_pct": -0.5633802816901401
+      "previous_date": "2026-12-24",
+      "previous_value": 3.53,
+      "change_pct": -0.28328611898016387
     },
     {
       "id": "VXVCLS",
@@ -33,12 +33,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VXVCLS",
-      "value": 18.71,
-      "observation_date": "2026-12-24",
+      "value": 18.25,
+      "observation_date": "2026-12-28",
       "status": "available",
-      "previous_date": "2026-12-23",
-      "previous_value": 19.16,
-      "change_pct": -2.3486430062630403
+      "previous_date": "2026-12-24",
+      "previous_value": 18.71,
+      "change_pct": -2.458578300374137
     },
     {
       "id": "GDP",
@@ -98,12 +98,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/SP500",
-      "value": 7430.93,
-      "observation_date": "2026-12-24",
+      "value": 7418.97,
+      "observation_date": "2026-12-28",
       "status": "available",
-      "previous_date": "2026-12-23",
-      "previous_value": 7378.44,
-      "change_pct": 0.7113969890654381
+      "previous_date": "2026-12-24",
+      "previous_value": 7430.93,
+      "change_pct": -0.16094889872465545
     },
     {
       "id": "NASDAQCOM",
@@ -124,12 +124,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 14.82,
-      "observation_date": "2026-12-24",
+      "value": 15.43,
+      "observation_date": "2026-12-28",
       "status": "available",
-      "previous_date": "2026-12-23",
-      "previous_value": 15.68,
-      "change_pct": -5.484693877551017
+      "previous_date": "2026-12-24",
+      "previous_value": 14.82,
+      "change_pct": 4.116059379217263
     },
     {
       "id": "DGS10",
