@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T22:42:35.755374+00:00",
+  "fetched_at": "2026-12-30T03:01:34.634191+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -72,12 +72,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/DJIA",
-      "value": 50481.92,
-      "observation_date": "2026-12-28",
+      "value": 50455.94,
+      "observation_date": "2026-12-29",
       "status": "available",
-      "previous_date": "2026-12-24",
-      "previous_value": 50539.15,
-      "change_pct": -0.11323894446186866
+      "previous_date": "2026-12-28",
+      "previous_value": 50481.92,
+      "change_pct": -0.05146396967468103
     },
     {
       "id": "NASDAQ100",
