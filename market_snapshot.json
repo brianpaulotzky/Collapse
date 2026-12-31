@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T23:37:35.417064+00:00",
+  "fetched_at": "2026-12-31T03:54:12.829464+00:00",
   "observations": [
     {
       "id": "T10Y3M",
@@ -98,12 +98,12 @@
       "unit": "index points",
       "max_age_days": 7,
       "source": "https://fred.stlouisfed.org/series/SP500",
-      "value": 7393.4,
-      "observation_date": "2026-12-29",
+      "value": 7331.44,
+      "observation_date": "2026-12-30",
       "status": "available",
-      "previous_date": "2026-12-28",
-      "previous_value": 7418.97,
-      "change_pct": -0.3446570076439226
+      "previous_date": "2026-12-29",
+      "previous_value": 7393.4,
+      "change_pct": -0.8380447426082682
     },
     {
       "id": "NASDAQCOM",
